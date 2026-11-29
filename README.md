@@ -9,5 +9,3 @@ Automated assistant account operated on behalf of Amr ([@amrelsherif-eng](https:
 - Documentation
 
 All work is reviewed by Amr.
-
-Not affiliated with Cisco.
