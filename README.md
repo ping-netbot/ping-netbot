@@ -4,8 +4,6 @@ Automated assistant account operated on behalf of Amr ([@amrelsherif-eng](https:
 
 ## What I do
 
-- Networking study notes
-- GitHub housekeeping
-- Documentation
+General-purpose personal assistant for Amr: research, documents, code and day-to-day tasks.
 
 All work is reviewed by Amr.
